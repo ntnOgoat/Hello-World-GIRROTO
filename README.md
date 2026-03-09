@@ -1,2 +1,8 @@
-# Hello-World-GIROTTO
-Professor Girotto
+#include <stdio.h>
+
+int main()
+{
+    printf("Hello, World!\n");
+    
+    return 0;
+}
